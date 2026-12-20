@@ -1,0 +1,53 @@
+{
+  "vehicle": "Formula Student IC — Honda CBR600RR Baseline",
+  "engine": {
+    "model": "Honda CBR600RR (2016)",
+    "cylinders": 4,
+    "displacement_cc": 599.0,
+    "bore_mm": 67.0,
+    "stroke_mm": 42.5,
+    "compression_ratio": 12.2,
+    "fuel": "Gasoline",
+    "peak_power_kw": 50.0,
+    "peak_power_rpm": 10000.0,
+    "peak_torque_nm": 58.0,
+    "peak_torque_rpm": 8000.0,
+    "torque_80pct_rpm": 7500.0
+  },
+  "intake": {
+    "restrictor_diameter_mm": 20.0,
+    "throttle_body_mm": 32.0,
+    "throttle_control": "Servo-controlled linear ETC (MoTeC M800)",
+    "plenum_volume_cc": 2150.0,
+    "runner_length_mm": 200.0,
+    "runner_id_mm": 32.0,
+    "injector_count": 4,
+    "fuel_pressure_bar": 3.45,
+    "injector_distance_to_valve_mm": 25.0
+  },
+  "exhaust": {
+    "configuration": "4-2-1",
+    "effective_runner_length_mm": 650.0,
+    "primary_diameter_mm": 33.0,
+    "collector_diameter_mm": 53.0
+  },
+  "drivetrain": {
+    "final_drive_ratio": 3.23,
+    "tire_outer_diameter_in": 20.5,
+    "gear_speeds_kph_at_10000rpm": {
+      "1": 63.0,
+      "2": 86.0,
+      "3": 104.0,
+      "4": 120.0,
+      "5": 132.0,
+      "6": 143.0
+    }
+  },
+  "aero_and_mass": {
+    "mass_with_driver_kg": 298.0,
+    "air_density_kg_m3": 1.162,
+    "cl": 2.6,
+    "cd": 1.38,
+    "ref_area_m2": 1.35
+  }
+}
