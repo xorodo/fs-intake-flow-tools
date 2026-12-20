@@ -3,6 +3,7 @@ import unittest
 from fuel_and_drivetrain_check import aero_drag_power_kw, injector_flow_demand_cc_min
 from restrictor_flow import calc_choked_flow, estimate_choke_rpm, pressure_at_altitude
 from runner_plenum_sizing import helmholtz_hz, mean_piston_speed, mean_runner_mach, runner_length_mm
+from venturi_diffuser import evaluate_diffuser
 
 
 class TestIntakeFlowTools(unittest.TestCase):
@@ -37,6 +38,14 @@ class TestIntakeFlowTools(unittest.TestCase):
         self.assertGreater(min_inj, cc_min)
         drag_80 = aero_drag_power_kw(80.0, 1.162, 1.38, 1.35)
         self.assertAlmostEqual(drag_80, 11.88, places=1)
+
+    def test_venturi_diffuser_recovery_and_separation(self):
+        low = evaluate_diffuser(20.0, 45.0, 5.0)
+        high = evaluate_diffuser(20.0, 45.0, 12.0)
+        self.assertGreater(low["cp_actual"], high["cp_actual"])
+        self.assertIn("Low", low["separation_risk"])
+        self.assertIn("High", high["separation_risk"])
+        self.assertGreater(low["length_mm"], high["length_mm"])
 
 
 if __name__ == "__main__":
