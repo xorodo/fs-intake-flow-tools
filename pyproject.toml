@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fs-intake-flow-tools"
+version = "0.3.0"
+description = "Zero-dependency Python 3 engineering toolkit for Formula Student / FSAE intake restrictor flow, venturi diffuser recovery, runner/plenum tuning, and drivetrain checks."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+keywords = ["formula-student", "fsae", "motorsport", "fluid-dynamics", "compressible-flow", "intake"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/xorodo/fs-intake-flow-tools"
+Repository = "https://github.com/xorodo/fs-intake-flow-tools"
+Issues = "https://github.com/xorodo/fs-intake-flow-tools/issues"
+
+[project.scripts]
+fs-restrictor = "restrictor_flow:main"
+fs-runner = "runner_plenum_sizing:main"
+fs-drivetrain = "fuel_and_drivetrain_check:main"
+fs-diffuser = "venturi_diffuser:main"
+
+[tool.setuptools]
+py-modules = [
+    "restrictor_flow",
+    "runner_plenum_sizing",
+    "fuel_and_drivetrain_check",
+    "venturi_diffuser",
+]
