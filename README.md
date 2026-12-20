@@ -1,5 +1,5 @@
 # fs-intake-flow-tools
-
+[[https://github.com/xorodo/fs-intake-flow-tools/actions/workflows/tests.yml/badge.svg]](https://github.com/xorodo/fs-intake-flow-tools/actions/workflows/tests.yml)
 Zero-dependency Python 3 engineering utilities for **Formula Student / FSAE** intake system sizing, 1D compressible restrictor flow analysis, fuel injector demand checks, and drivetrain/aero speed verification.
 
 Calibrated with a real **Honda CBR600RR (599 cc, 4-cylinder)** Formula Student IC baseline (20 mm restrictor, 32 mm servo-controlled ETC, 2150 cc plenum, 200 mm runners, MoTeC M800 ECU, 3.23 final drive).
